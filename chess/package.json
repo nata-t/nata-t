@@ -1,0 +1,15 @@
+{
+  "name": "readme-chess",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "tiles": "node src/tiles.mjs",
+    "render": "node src/render.mjs",
+    "process": "node src/process.mjs",
+    "reply": "node src/reply.mjs"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0"
+  }
+}

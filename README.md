@@ -1,124 +1,67 @@
-<br clear="both">
+<!-- README.md is generated from chess/README.template.md on every move. Edit the template, not README.md. -->
 
-<div align="center">
-  <img height="300" src="https://images.unsplash.com/photo-1669023414171-56f0740e34cd?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"  />
-</div>
+<table>
+<tr>
+<td valign="top" width="420">
+<h3>♟️ Play chess on my profile</h3>
+<p><sub>ONE BOARD · EVERY VISITOR · PICK A SIDE, MAKE YOUR MOVE</sub></p>
+<a href="#how-to-play"><img src="chess/assets/tiles/bar-top.svg" width="394" height="26" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-8.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bR-base.svg" width="46" height="46" align="top" alt="a8 Black Rook"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bN-base.svg" width="46" height="46" align="top" alt="b8 Black Knight"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bB-base.svg" width="46" height="46" align="top" alt="c8 Black Bishop"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bQ-base.svg" width="46" height="46" align="top" alt="d8 Black Queen"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bK-base.svg" width="46" height="46" align="top" alt="e8 Black King"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bB-base.svg" width="46" height="46" align="top" alt="f8 Black Bishop"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bN-base.svg" width="46" height="46" align="top" alt="g8 Black Knight"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bR-base.svg" width="46" height="46" align="top" alt="h8 Black Rook"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-7.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bP-base.svg" width="46" height="46" align="top" alt="a7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bP-base.svg" width="46" height="46" align="top" alt="b7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bP-base.svg" width="46" height="46" align="top" alt="c7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bP-base.svg" width="46" height="46" align="top" alt="d7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bP-base.svg" width="46" height="46" align="top" alt="e7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bP-base.svg" width="46" height="46" align="top" alt="f7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-bP-base.svg" width="46" height="46" align="top" alt="g7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-bP-base.svg" width="46" height="46" align="top" alt="h7 Black Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-6.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="a6"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="b6"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="c6"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="d6"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="e6"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="f6"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="g6"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="h6"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-5.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="a5"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="b5"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="c5"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="d5"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="e5"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="f5"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="g5"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="h5"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-4.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="a4"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="b4"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="c4"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="d4"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="e4"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="f4"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="g4"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="h4"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-3.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="a3"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="b3"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="c3"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="d3"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="e3"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="f3"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-e-base.svg" width="46" height="46" align="top" alt="g3"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-e-base.svg" width="46" height="46" align="top" alt="h3"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-2.svg" width="18" height="46" align="top" alt=""></a><a href="chess/moves/a2.md"><img src="chess/assets/tiles/l-wP-base.svg" width="46" height="46" align="top" alt="a2 White Pawn"></a><a href="chess/moves/b2.md"><img src="chess/assets/tiles/d-wP-base.svg" width="46" height="46" align="top" alt="b2 White Pawn"></a><a href="chess/moves/c2.md"><img src="chess/assets/tiles/l-wP-base.svg" width="46" height="46" align="top" alt="c2 White Pawn"></a><a href="chess/moves/d2.md"><img src="chess/assets/tiles/d-wP-base.svg" width="46" height="46" align="top" alt="d2 White Pawn"></a><a href="chess/moves/e2.md"><img src="chess/assets/tiles/l-wP-base.svg" width="46" height="46" align="top" alt="e2 White Pawn"></a><a href="chess/moves/f2.md"><img src="chess/assets/tiles/d-wP-base.svg" width="46" height="46" align="top" alt="f2 White Pawn"></a><a href="chess/moves/g2.md"><img src="chess/assets/tiles/l-wP-base.svg" width="46" height="46" align="top" alt="g2 White Pawn"></a><a href="chess/moves/h2.md"><img src="chess/assets/tiles/d-wP-base.svg" width="46" height="46" align="top" alt="h2 White Pawn"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/rank-1.svg" width="18" height="46" align="top" alt=""></a><a href="#how-to-play"><img src="chess/assets/tiles/d-wR-base.svg" width="46" height="46" align="top" alt="a1 White Rook"></a><a href="chess/moves/b1.md"><img src="chess/assets/tiles/l-wN-base.svg" width="46" height="46" align="top" alt="b1 White Knight"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-wB-base.svg" width="46" height="46" align="top" alt="c1 White Bishop"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-wQ-base.svg" width="46" height="46" align="top" alt="d1 White Queen"></a><a href="#how-to-play"><img src="chess/assets/tiles/d-wK-base.svg" width="46" height="46" align="top" alt="e1 White King"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-wB-base.svg" width="46" height="46" align="top" alt="f1 White Bishop"></a><a href="chess/moves/g1.md"><img src="chess/assets/tiles/d-wN-base.svg" width="46" height="46" align="top" alt="g1 White Knight"></a><a href="#how-to-play"><img src="chess/assets/tiles/l-wR-base.svg" width="46" height="46" align="top" alt="h1 White Rook"></a><a href="#how-to-play"><img src="chess/assets/tiles/edge.svg" width="8" height="46" align="top" alt=""></a><br>
+<a href="#how-to-play"><img src="chess/assets/tiles/bar-bottom.svg" width="394" height="26" align="top" alt=""></a>
+<p><img src="chess/assets/tiles/icon-wK.svg" width="22" height="22" align="absmiddle" alt=""> <b>White to move</b><br><sub>GAME #1 · MOVE 1 · FRESH BOARD</sub></p>
+<p>⏳ <b>Nobody has joined White yet</b> — be the first, then make the move.</p>
+<p><a href="https://github.com/nata-t/nata-t/issues/new?title=chess%7Cjoin%7Cwhite%7Cg1&body=**Just%20press%20%E2%80%9CCreate%E2%80%9D**%20%E2%80%94%20you%20don't%20need%20to%20write%20anything.%0A%0AA%20bot%20checks%20the%20request%2C%20updates%20the%20board%20and%20replies%20here%20within%20a%20minute%20or%20two.%20Then%20head%20back%20to%20the%20board%3A%20https%3A%2F%2Fgithub.com%2Fnata-t%0A%0A%3Csub%3EPlease%20don't%20edit%20the%20title%3B%20it%20tells%20the%20bot%20what%20to%20do.%3C%2Fsub%3E"><img src="chess/assets/tiles/join-w.svg" width="182" height="44" alt="Join White"></a>&nbsp;<a href="https://github.com/nata-t/nata-t/issues/new?title=chess%7Cjoin%7Cblack%7Cg1&body=**Just%20press%20%E2%80%9CCreate%E2%80%9D**%20%E2%80%94%20you%20don't%20need%20to%20write%20anything.%0A%0AA%20bot%20checks%20the%20request%2C%20updates%20the%20board%20and%20replies%20here%20within%20a%20minute%20or%20two.%20Then%20head%20back%20to%20the%20board%3A%20https%3A%2F%2Fgithub.com%2Fnata-t%0A%0A%3Csub%3EPlease%20don't%20edit%20the%20title%3B%20it%20tells%20the%20bot%20what%20to%20do.%3C%2Fsub%3E"><img src="chess/assets/tiles/join-b.svg" width="182" height="44" alt="Join Black"></a></p>
+<p><img src="chess/assets/tiles/icon-wK.svg" width="20" height="20" align="absmiddle" alt=""> <b>White</b> <sub>0 PLAYERS</sub></p>
+<p><img src="chess/assets/tiles/icon-bK.svg" width="20" height="20" align="absmiddle" alt=""> <b>Black</b> <sub>0 PLAYERS</sub></p>
+<h4>Latest moves</h4>
+<p><sub>No moves yet — the first one could be yours.</sub></p>
+<h4>Leaderboard</h4>
+<p><sub>Empty for now. Play a move to get on it.</sub></p>
+</td>
+<td valign="top">
+<a href="https://natnael.cc"><img src="assets/record.webp" width="400" alt="Natnael Tadele — Software Engineer, Addis Ababa. Works in TypeScript and Go. Open to work."></a>
+<p>I build the software behind <b>Ethiopian banks, shipping lines and classrooms</b> — and the interfaces people use to reach it.</p>
+<p>Full-stack engineer working in TypeScript and Go. I like the whole path: designing the interface in Figma, building it, and wiring it to the APIs and servers it depends on.</p>
+<p>
+<b>6 + 1</b> <sub>CBE SMART BRANCHES LIVE, PLUS HEAD OFFICE</sub><br>
+<b>39</b> <sub>BANKS ON THE ATM VOICE-GUIDANCE ROLLOUT</sub><br>
+<b>3 yrs</b> <sub>SHIPPING PRODUCTION SOFTWARE</sub>
+</p>
+<p><sub>NOW</sub> Software Engineer, <b>Moti Engineering</b><br>
+<sub>BEFORE</sub> Koket Investment · Alpha ICT Tech<br>
+<sub>STACK</sub> <code>TypeScript</code> <code>Go</code> <code>React</code> <code>Next.js</code> <code>Vue</code> <code>NestJS</code> <code>Gin</code> <code>PostgreSQL</code> <code>Docker</code></p>
+<p><b>Open to full-time roles, remote or relocation.</b><br>
+<a href="mailto:nathanaeltadelez@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/natnael-tadele7/">LinkedIn</a> · <a href="https://t.me/NATHENAEAL7">Telegram</a> · <a href="https://natnael.cc/Natnael_Tadele_CV.pdf">Download CV</a></p>
+<p><sub>TWO PORTFOLIOS, SAME WORK</sub></p>
+<a href="https://natnael.cc"><img src="assets/preview-natnael-cc.webp" width="400" alt="Preview of natnael.cc"></a>
+<p><a href="https://natnael.cc"><b>natnael.cc</b></a> — <i>On File.</i> Every project starts as the paper it replaced and ends as the system I built.</p>
+<a href="https://duo.natnael.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/preview-duo-dark.webp"><img src="assets/preview-duo-light.webp" width="400" alt="Preview of duo.natnael.cc"></picture></a>
+<p><a href="https://duo.natnael.cc"><b>duo.natnael.cc</b></a> — <i>Hello, hello.</i> The same portfolio on a foldable phone you can unlock, open and use.</p>
+</td>
+</tr>
+</table>
 
-###
+## How to play
 
-<h1 align="center">Hi 👋! My name is Natnael Tadele and I'm a web developer, from Addis Ababa, Ethipia</h1>
+1. **Pick a side.** Press **Join White** or **Join Black** under the board, then **Create** on the issue that opens. You stay on that side until the game ends.
+2. **Make your move.** When it's your side's turn, click one of its pieces, click a highlighted square, and press **Create** again.
+3. **Wait a minute.** A GitHub Action checks the move, plays it, redraws this page and replies on your issue.
 
-###
+**One move per player per game.** Each person gets one move, so the game is played by as many people as possible. If a side hasn't moved for 24 hours, anyone already on that side can move again, so the game never gets stuck.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nata-t&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nata-t&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<details>
+<summary><b>How it works</b></summary>
+<br>
 
-###
+A README can't run code, so everything here is images and links. Each square is a separate SVG wrapped in a link. Clicking a piece opens a page in this repo with the possible squares highlighted, and each of those squares links to a pre-filled GitHub issue. When you submit the issue, [a workflow](.github/workflows/chess.yml) checks you've joined, that it's your side's turn and that you haven't used your move, plays it with [chess.js](https://github.com/jhlywa/chess.js), saves the game in [`chess/state.json`](chess/state.json) and rewrites this README. Accounts younger than 30 days can't play, to keep out throwaway accounts.
 
-<br clear="both">
+Pieces: Colin M.L. Burnett's set ([GPL v2+](https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces)), as used on lichess.
 
-<img align="right" height="300" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966"  />
-
-###
-
-<h2 align="left">🌟Little About Me</h2>
-
-###
-
-<p align="left">💻 Full-stack developer with a strong foundation in web development</p>
-
-###
-
-<p align="left">📫 Reach me at: nathanaeltadelez@gmail.com</p>
-
-###
-
-<p align="left">☕ I run on code and coffee — black, no sugar.</p>
-
-###
-
-<p align="left">🧠 Experienced in UI/UX design and full stack development</p>
-
-###
-
-<p align="left">🌍 Passionate about tech</p>
-
-###
-
-<h2 align="left">🚀 Skills & Technologies</h2>
-
-###
-
-<br clear="both">
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" height="30" alt="nuxtjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-</div>
-
-###
-
-<h2 align="left">📫 Let's Connect</h2>
-
-###
-
-<br clear="both">
-
-<div align="left">
-  <a href="nathanaeltadelez@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://t.me/NATHENAEAL7" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/natnael-tadele7/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<img src="https://raw.githubusercontent.com/nata-t/nata-t/output/snake.svg" alt="Snake animation" />
-
-###
+</details>

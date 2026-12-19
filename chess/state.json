@@ -1,0 +1,18 @@
+{
+  "game": {
+    "id": 1,
+    "startedAt": "2026-12-19T08:12:33.245Z",
+    "turnSince": "2026-12-19T08:12:33.245Z",
+    "teams": {},
+    "moved": [],
+    "moves": []
+  },
+  "last": null,
+  "stats": {
+    "games": 0,
+    "white": 0,
+    "black": 0,
+    "draws": 0,
+    "players": {}
+  }
+}
