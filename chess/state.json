@@ -3,7 +3,9 @@
     "id": 1,
     "startedAt": "2026-12-19T08:12:33.245Z",
     "turnSince": "2026-12-19T08:12:33.245Z",
-    "teams": {},
+    "teams": {
+      "nata-t": "w"
+    },
     "moved": [],
     "moves": []
   },
