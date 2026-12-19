@@ -2,13 +2,14 @@
   "game": {
     "id": 1,
     "startedAt": "2026-12-19T08:12:33.245Z",
-    "turnSince": "2026-12-19T08:37:57.291Z",
+    "turnSince": "2026-12-19T08:51:30.798Z",
     "teams": {
       "nata-t": "w",
       "DanatGutema": "b"
     },
     "moved": [
-      "nata-t"
+      "nata-t",
+      "DanatGutema"
     ],
     "moves": [
       {
@@ -17,6 +18,13 @@
         "color": "w",
         "by": "nata-t",
         "at": "2026-12-19T08:37:57.291Z"
+      },
+      {
+        "uci": "c7c5",
+        "san": "c5",
+        "color": "b",
+        "by": "DanatGutema",
+        "at": "2026-12-19T08:51:30.798Z"
       }
     ]
   },
@@ -28,6 +36,10 @@
     "draws": 0,
     "players": {
       "nata-t": {
+        "moves": 1,
+        "wins": 0
+      },
+      "DanatGutema": {
         "moves": 1,
         "wins": 0
       }
