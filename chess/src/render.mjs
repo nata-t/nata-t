@@ -40,7 +40,7 @@ const a = (href, inner) => `<a href="${href}">${inner}</a>`;
  */
 function boardHtml(chess, { tiles, look, idle }) {
   const rows = [];
-  rows.push(a(idle, img(`${tiles}bar-top.svg`, BOARD_W, FRAME.bar, "")) + "<br>");
+  rows.push(a(idle, img(`${tiles}bar-top.svg`, BOARD_W, FRAME.title, "Play chess on my profile")) + "<br>");
   const board = chess.board();
   for (let r = 0; r < 8; r++) {
     const rank = 8 - r;

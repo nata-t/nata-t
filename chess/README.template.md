@@ -1,51 +1,40 @@
 <!-- README.md is generated from chess/README.template.md on every move. Edit the template, not README.md. -->
-<!-- The game is a table floated left: on a wide screen the about section flows beside it, on a phone it drops below. The 400px record card comes first, so the about section only starts beside the game when there is room for it. -->
+<!-- Layout: the about section is a table floated right, and the game flows beside it. The board starts with a 276px image, so on a screen too narrow for both it drops below the about section instead of squeezing. GitHub strips CSS, so floats are the only way to get two columns that also stack on a phone. -->
 
-<table align="left">
+<table align="right">
 <tr>
-<td valign="top" width="322">
-<h3>♟️ Play chess on my profile</h3>
-<p><sub>ONE BOARD · EVERY VISITOR · PICK A SIDE, MAKE YOUR MOVE</sub></p>
+<td valign="top" width="430">
+<a href="https://natnael.cc"><img src="assets/record.webp" width="400" alt="Natnael Tadele — Senior Full-Stack Developer, Addis Ababa. Works in TypeScript and Go. Open to work."></a>
+<p>I'm a Senior Full-Stack Developer based in Addis Ababa, Ethiopia. I mainly work with TypeScript and Go. I graduated from Bahir Dar University with a degree in Computer Science in July 2024. I have nearly three years of professional industry experience and over eight years of overall development experience, having started programming during high school.</p>
+<p>My interest in technology began with watching product reviews on YouTube. I was first introduced to programming when a high school teacher gave us an HTML assignment. Over the years, especially during university, my love for tech and development grew.</p>
+<p>Since then, I've had the opportunity to work on multiple projects. I have been working as a Senior Full-Stack Developer, Team Lead, and Technical Lead. What I enjoy most is the process of solving problems, being creative, figuring out how things work, and finding better ways to build them.</p>
+<p>
+<b>6 + 1</b> <sub>CBE SMART BRANCHES LIVE, PLUS HEAD OFFICE</sub><br>
+<b>39</b> <sub>BANKS ON THE ATM VOICE-GUIDANCE ROLLOUT</sub><br>
+<b>3 yrs</b> <sub>SHIPPING PRODUCTION SOFTWARE</sub>
+</p>
+<p><sub>NOW</sub> Software Engineer, <b>Moti Engineering</b><br>
+<sub>BEFORE</sub> Koket Investment · Alpha ICT Tech<br>
+<sub>STACK</sub> <code>TypeScript</code> <code>Go</code> <code>React</code> <code>Next.js</code> <code>Vue</code> <code>NestJS</code> <code>Gin</code> <code>PostgreSQL</code> <code>Docker</code></p>
+<p><b>Open to full-time roles, remote or relocation.</b><br>
+<a href="mailto:nathanaeltadelez@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/natnael-tadele7/">LinkedIn</a> · <a href="https://t.me/NATHENAEAL7">Telegram</a> · <a href="https://natnael.cc/Natnael_Tadele_CV.pdf">Download CV</a></p>
+<p><sub>TWO PORTFOLIOS, SAME WORK</sub></p>
+<a href="https://natnael.cc"><img src="assets/preview-natnael-cc.webp" width="400" alt="Preview of natnael.cc"></a>
+<p><a href="https://natnael.cc"><b>natnael.cc</b></a> — <i>On File.</i> Every project starts as the paper it replaced and ends as the system I built.</p>
+<a href="https://duo.natnael.cc"><img src="assets/preview-duo.webp" width="400" alt="Preview of duo.natnael.cc in light and dark"></a>
+<p><a href="https://duo.natnael.cc"><b>duo.natnael.cc</b></a> — <i>Hello, hello.</i> The same portfolio on a foldable phone you can unlock, open and use.</p>
+</td>
+</tr>
+</table>
+
+<div>
 {{board}}
 {{status}}
 <h4>Latest moves</h4>
 {{recent}}
 <h4>Leaderboard</h4>
 {{leaderboard}}
-</td>
-</tr>
-</table>
-
-<a href="https://natnael.cc"><img src="assets/record.webp" width="400" alt="Natnael Tadele — Senior Full-Stack Developer, Addis Ababa. Works in TypeScript and Go. Open to work."></a>
-
-<p>I'm a Senior Full-Stack Developer based in Addis Ababa, Ethiopia. I mainly work with TypeScript and Go. I graduated from Bahir Dar University with a degree in Computer Science in July 2024. I have nearly three years of professional industry experience and over eight years of overall development experience, having started programming during high school.</p>
-
-<p>My interest in technology began with watching product reviews on YouTube. I was first introduced to programming when a high school teacher gave us an HTML assignment. Over the years, especially during university, my love for tech and development grew.</p>
-
-<p>Since then, I've had the opportunity to work on multiple projects. I have been working as a Senior Full-Stack Developer, Team Lead, and Technical Lead. What I enjoy most is the process of solving problems, being creative, figuring out how things work, and finding better ways to build them.</p>
-
-<p>
-<b>6 + 1</b> <sub>CBE SMART BRANCHES LIVE, PLUS HEAD OFFICE</sub><br>
-<b>39</b> <sub>BANKS ON THE ATM VOICE-GUIDANCE ROLLOUT</sub><br>
-<b>3 yrs</b> <sub>SHIPPING PRODUCTION SOFTWARE</sub>
-</p>
-
-<p><sub>NOW</sub> Software Engineer, <b>Moti Engineering</b><br>
-<sub>BEFORE</sub> Koket Investment · Alpha ICT Tech<br>
-<sub>STACK</sub> <code>TypeScript</code> <code>Go</code> <code>React</code> <code>Next.js</code> <code>Vue</code> <code>NestJS</code> <code>Gin</code> <code>PostgreSQL</code> <code>Docker</code></p>
-
-<p><b>Open to full-time roles, remote or relocation.</b><br>
-<a href="mailto:nathanaeltadelez@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/natnael-tadele7/">LinkedIn</a> · <a href="https://t.me/NATHENAEAL7">Telegram</a> · <a href="https://natnael.cc/Natnael_Tadele_CV.pdf">Download CV</a></p>
-
-<p><sub>TWO PORTFOLIOS, SAME WORK</sub></p>
-
-<a href="https://natnael.cc"><img src="assets/preview-natnael-cc.webp" width="400" alt="Preview of natnael.cc"></a>
-
-<p><a href="https://natnael.cc"><b>natnael.cc</b></a> — <i>On File.</i> Every project starts as the paper it replaced and ends as the system I built.</p>
-
-<a href="https://duo.natnael.cc"><img src="assets/preview-duo.webp" width="400" alt="Preview of duo.natnael.cc in light and dark"></a>
-
-<p><a href="https://duo.natnael.cc"><b>duo.natnael.cc</b></a> — <i>Hello, hello.</i> The same portfolio on a foldable phone you can unlock, open and use.</p>
+</div>
 
 <br clear="both">
 

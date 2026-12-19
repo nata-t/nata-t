@@ -82,17 +82,24 @@ function tile(light, piece, state) {
 // Frame: rank numbers on the left, a thin edge on the right, file letters
 // above and below. Bars are at least as tall as a line of README text, so
 // the rows stack without gaps.
-export const FRAME = { rank: 14, edge: 6, bar: 26 };
+export const FRAME = { rank: 14, edge: 6, bar: 26, title: 52 };
 export const BOARD_W = FRAME.rank + SQ * 8 + FRAME.edge;
 
+// The top bar doubles as the game's title, so the board is the first thing in
+// its column and drops below the about section when the column is too narrow.
 function bar(top) {
   const r = 10;
   const w = BOARD_W;
-  const h = FRAME.bar;
+  const h = top ? FRAME.title : FRAME.bar;
   const shape = top
     ? `M0 ${h}V${r}a${r} ${r} 0 0 1 ${r}-${r}H${w - r}a${r} ${r} 0 0 1 ${r} ${r}V${h}z`
     : `M0 0H${w}V${h - r}a${r} ${r} 0 0 1-${r} ${r}H${r}a${r} ${r} 0 0 1-${r}-${r}z`;
   let body = `<path d="${shape}" fill="${theme.frame}"/>`;
+  if (top) {
+    body +=
+      pieceGroup("wN", 20, 11, 6) +
+      `<text x="36" y="21" font-family="${SANS}" font-size="12" font-weight="700" letter-spacing="0.9" fill="${theme.frameInk}">PLAY CHESS ON MY PROFILE</text>`;
+  }
   const y = top ? h - 8 : 16;
   "abcdefgh".split("").forEach((f, i) => {
     const x = FRAME.rank + SQ * i + SQ / 2;
@@ -112,7 +119,7 @@ const edge = () => svg(FRAME.edge, SQ, `<rect width="${FRAME.edge}" height="${SQ
 
 /** A pill button with a piece on it: "Join White" / "Join Black". Two fit
  * side by side under the board. */
-export const BUTTON = { w: 142, h: 40 };
+export const BUTTON = { w: 136, h: 40 };
 
 function button(color) {
   const { w, h } = BUTTON;
@@ -122,8 +129,8 @@ function button(color) {
   const stroke = white ? "rgba(23,22,20,0.22)" : "rgba(236,230,217,0.18)";
   const body =
     `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="${h / 2}" fill="${bg}" stroke="${stroke}"/>` +
-    pieceGroup(white ? "wK" : "bK", 26, 9, 7) +
-    `<text x="40" y="25" font-family="${SANS}" font-size="14" font-weight="600" fill="${fg}">Join ${white ? "White" : "Black"}</text>`;
+    pieceGroup(white ? "wK" : "bK", 24, 9, 8) +
+    `<text x="38" y="25" font-family="${SANS}" font-size="13.5" font-weight="600" fill="${fg}">Join ${white ? "White" : "Black"}</text>`;
   return svg(w, h, body);
 }
 
