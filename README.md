@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td valign="top" width="420">
+<td valign="top" width="440">
 <h3>♟️ Play chess on my profile</h3>
 <p><sub>ONE BOARD · EVERY VISITOR · PICK A SIDE, MAKE YOUR MOVE</sub></p>
 <a href="#how-to-play"><img src="chess/assets/tiles/bar-top.svg" width="394" height="26" align="top" alt=""></a><br>
