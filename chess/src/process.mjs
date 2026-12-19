@@ -47,7 +47,7 @@ function message(res, login, state) {
   const back = `[Back to the board →](${BOARD})`;
   switch (res.code) {
     case "joined":
-      return `Welcome to ${side(res.color)}, @${login}! ♟️\n\nYou're on ${COLOR_NAME[res.color]} until game #${res.gameId} ends. When it's ${COLOR_NAME[res.color]}'s turn, click one of its pieces on the board to make your move.\n\n${back}`;
+      return `Welcome to ${side(res.color)}, @${login}! ♟️\n\nYou're on ${COLOR_NAME[res.color]} until game ${res.gameId} ends. When it's ${COLOR_NAME[res.color]}'s turn, click one of its pieces on the board to make your move.\n\n${back}`;
     case "already-joined":
       return `You're already on ${side(res.color)} for this game, @${login}. Click one of its pieces when it's ${COLOR_NAME[res.color]}'s turn.\n\n${back}`;
     case "team-locked":
@@ -65,8 +65,8 @@ function message(res, login, state) {
       const head =
         l.result === "draw"
           ? `**${res.san}** — and that's a draw by ${l.reason}! 🤝`
-          : `**${res.san}** — checkmate! **${COLOR_NAME[l.result]} wins** game #${l.id}. 🏆`;
-      return `${head}\n\n${l.moves} moves by ${l.players} players. Thanks for the finishing move, @${login}. A new game has started; pick a side for game #${g.id}.\n\n${back}`;
+          : `**${res.san}** — checkmate! **${COLOR_NAME[l.result]} wins** game ${l.id}. 🏆`;
+      return `${head}\n\n${l.moves} moves by ${l.players} players. Thanks for the finishing move, @${login}. A new game has started; pick a side for game ${g.id}.\n\n${back}`;
     }
     case "not-joined":
       return `You need to pick a side before you can move, @${login}. [Join White](${joinUrl("w", g.id)}) or [join Black](${joinUrl("b", g.id)}), then make your move.`;
@@ -81,7 +81,7 @@ function message(res, login, state) {
     case "illegal":
       return `\`${res.uci}\` isn't a legal move in this position, @${login}. Click a piece on the board to see where it can go.\n\n${back}`;
     case "new-game":
-      return `Started game #${res.gameId}. ${back}`;
+      return `Started game ${res.gameId}. ${back}`;
     case "owner-only":
       return `Only @${OWNER} can start a new game early.`;
     case "too-new":

@@ -5,7 +5,7 @@
 
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { BOARD_W, FRAME, tileName } from "./tiles.mjs";
+import { BOARD_W, BUTTON, FRAME, tileName } from "./tiles.mjs";
 import { COLOR_NAME, load, replay } from "./game.mjs";
 import { OWNER, PAGES_DIR, README, REPO, SQ, STALL_MS, TEMPLATE } from "./config.mjs";
 
@@ -113,7 +113,7 @@ function status(state, chess, tiles) {
   const moveNo = Math.floor(g.moves.length / 2) + 1;
   let headline = `${icon(tiles, turn + "K", 22)} <b>${COLOR_NAME[turn]} to move</b>`;
   if (chess.inCheck()) headline += ` — <b>check!</b>`;
-  lines.push(`<p>${headline}<br><sub>GAME #${g.id} · MOVE ${moveNo} · ${g.moves.length ? `${g.moved.length} PLAYERS SO FAR` : "FRESH BOARD"}</sub></p>`);
+  lines.push(`<p>${headline}<br><sub>GAME ${g.id} · MOVE ${moveNo} · ${g.moves.length ? `${g.moved.length} PLAYERS SO FAR` : "FRESH BOARD"}</sub></p>`);
 
   const last = g.moves.at(-1);
   if (last) {
@@ -121,7 +121,7 @@ function status(state, chess, tiles) {
   } else if (state.last) {
     const l = state.last;
     const verdict = l.result === "draw" ? `ended in a draw (${l.reason})` : `was won by <b>${COLOR_NAME[l.result]}</b> by ${l.reason}`;
-    lines.push(`<p><sub>Game #${l.id} ${verdict} after ${l.moves} moves and ${l.players} players.</sub></p>`);
+    lines.push(`<p><sub>Game ${l.id} ${verdict} after ${l.moves} moves and ${l.players} players.</sub></p>`);
   }
 
   const turnTeam = teamOf(turn);
@@ -133,7 +133,7 @@ function status(state, chess, tiles) {
     lines.push(`<p>👆 On ${COLOR_NAME[turn]}'s team? <b>Click one of its pieces</b> to move it.</p>`);
   }
 
-  lines.push(`<p>${a(joinUrl("w", g.id), `<img src="${tiles}join-w.svg" width="182" height="44" alt="Join White">`)}&nbsp;${a(joinUrl("b", g.id), `<img src="${tiles}join-b.svg" width="182" height="44" alt="Join Black">`)}</p>`);
+  lines.push(`<p>${a(joinUrl("w", g.id), `<img src="${tiles}join-w.svg" width="${BUTTON.w}" height="${BUTTON.h}" alt="Join White">`)}&nbsp;${a(joinUrl("b", g.id), `<img src="${tiles}join-b.svg" width="${BUTTON.w}" height="${BUTTON.h}" alt="Join Black">`)}</p>`);
 
   const { byWhite, byBlack } = captured(chess, tiles);
   for (const c of ["w", "b"]) {
@@ -156,9 +156,9 @@ function recentMoves(state) {
   const rows = moves.map((m, i) => {
     const n = state.game.moves.length - i;
     const num = `${Math.ceil(n / 2)}${m.color === "w" ? "." : "…"}`;
-    return `<tr><td>${num}</td><td><code>${m.san}</code></td><td>${avatar(m.by, 20)} <a href="https://github.com/${m.by}">@${m.by}</a></td><td><sub>${when(m.at)}</sub></td></tr>`;
+    return `<tr><td>${num}</td><td><code title="${when(m.at)}">${m.san}</code></td><td>${avatar(m.by, 20)} <a href="https://github.com/${m.by}">@${m.by}</a></td></tr>`;
   });
-  return `<table><thead><tr><th>#</th><th>Move</th><th>Player</th><th>When</th></tr></thead><tbody>\n${rows.join("\n")}\n</tbody></table>`;
+  return `<table><thead><tr><th>#</th><th>Move</th><th>Player</th></tr></thead><tbody>\n${rows.join("\n")}\n</tbody></table>`;
 }
 
 function leaderboard(state) {
@@ -233,7 +233,7 @@ function movePage(state, chess, from, moves) {
 
 <a id="pick-a-square"></a>
 <p><b>Click a highlighted square</b>, then press <b>Create</b> on the page that opens.<br>
-<sub>GAME #${g.id} · MOVE ${Math.floor(ply / 2) + 1} · ${COLOR_NAME[chess.turn()].toUpperCase()} TO PLAY · CLICK THE PIECE AGAIN TO GO BACK</sub></p>
+<sub>GAME ${g.id} · MOVE ${Math.floor(ply / 2) + 1} · ${COLOR_NAME[chess.turn()].toUpperCase()} TO PLAY · CLICK THE PIECE AGAIN TO GO BACK</sub></p>
 
 <p>
 ${board}

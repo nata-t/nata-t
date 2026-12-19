@@ -20,5 +20,7 @@ export const STALL_MS = 24 * 60 * 60 * 1000;
 /** Accounts younger than this can't play (keeps out throwaway accounts). */
 export const MIN_ACCOUNT_AGE_DAYS = 30;
 
-/** Rendered size of one square in the README, in CSS pixels. */
-export const SQ = 46;
+/** Rendered size of one square in the README, in CSS pixels. Small enough
+ * that the whole board (292px) fits a 360px-wide phone; GitHub strips srcset, so one
+ * size has to serve every screen. */
+export const SQ = 34;

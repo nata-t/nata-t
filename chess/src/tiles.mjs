@@ -82,7 +82,7 @@ function tile(light, piece, state) {
 // Frame: rank numbers on the left, a thin edge on the right, file letters
 // above and below. Bars are at least as tall as a line of README text, so
 // the rows stack without gaps.
-export const FRAME = { rank: 18, edge: 8, bar: 26 };
+export const FRAME = { rank: 14, edge: 6, bar: 26 };
 export const BOARD_W = FRAME.rank + SQ * 8 + FRAME.edge;
 
 function bar(top) {
@@ -96,7 +96,7 @@ function bar(top) {
   const y = top ? h - 8 : 16;
   "abcdefgh".split("").forEach((f, i) => {
     const x = FRAME.rank + SQ * i + SQ / 2;
-    body += `<text x="${x}" y="${y}" text-anchor="middle" font-family="${MONO}" font-size="10.5" letter-spacing="0.5" fill="${theme.frameInk}" fill-opacity="0.62">${f.toUpperCase()}</text>`;
+    body += `<text x="${x}" y="${y}" text-anchor="middle" font-family="${MONO}" font-size="10" letter-spacing="0.5" fill="${theme.frameInk}" fill-opacity="0.62">${f.toUpperCase()}</text>`;
   });
   return svg(w, h, body);
 }
@@ -104,25 +104,26 @@ function bar(top) {
 function rankLabel(rank) {
   const body =
     `<rect width="${FRAME.rank}" height="${SQ}" fill="${theme.frame}"/>` +
-    `<text x="${FRAME.rank / 2 + 1}" y="${SQ / 2 + 4}" text-anchor="middle" font-family="${MONO}" font-size="10.5" fill="${theme.frameInk}" fill-opacity="0.62">${rank}</text>`;
+    `<text x="${FRAME.rank / 2 + 1}" y="${SQ / 2 + 3.5}" text-anchor="middle" font-family="${MONO}" font-size="10" fill="${theme.frameInk}" fill-opacity="0.62">${rank}</text>`;
   return svg(FRAME.rank, SQ, body);
 }
 
 const edge = () => svg(FRAME.edge, SQ, `<rect width="${FRAME.edge}" height="${SQ}" fill="${theme.frame}"/>`);
 
-/** A pill button with a piece on it: "Join White" / "Join Black". */
+/** A pill button with a piece on it: "Join White" / "Join Black". Two fit
+ * side by side under the board. */
+export const BUTTON = { w: 142, h: 40 };
+
 function button(color) {
-  const w = 182;
-  const h = 44;
+  const { w, h } = BUTTON;
   const white = color === "w";
   const bg = white ? "#f4efe4" : theme.frame;
   const fg = white ? theme.ink : theme.frameInk;
   const stroke = white ? "rgba(23,22,20,0.22)" : "rgba(236,230,217,0.18)";
   const body =
-    `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="22" fill="${bg}" stroke="${stroke}"/>` +
-    pieceGroup(white ? "wK" : "bK", 30, 10, 7) +
-    `<text x="50" y="27.5" font-family="${SANS}" font-size="14.5" font-weight="600" fill="${fg}">Join ${white ? "White" : "Black"}</text>` +
-    `<text x="${w - 22}" y="28" text-anchor="middle" font-family="${SANS}" font-size="16" fill="${fg}" fill-opacity="0.55">→</text>`;
+    `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="${h / 2}" fill="${bg}" stroke="${stroke}"/>` +
+    pieceGroup(white ? "wK" : "bK", 26, 9, 7) +
+    `<text x="40" y="25" font-family="${SANS}" font-size="14" font-weight="600" fill="${fg}">Join ${white ? "White" : "Black"}</text>`;
   return svg(w, h, body);
 }
 
